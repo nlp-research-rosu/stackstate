@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T13:59:34+00:00",
+ "run_at": "2026-11-28T22:43:00+00:00",
  "today": "2026-11-28",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -25,7 +25,7 @@
  ],
  "errors": [],
  "added_incidents": [
-  "474 2026-11-26 Gmail users (Remus infostealer victims) (other cause)"
+  "475 2026-11-28 College Board (other cause)"
  ],
  "added_proofs": [],
  "archived": 0,
