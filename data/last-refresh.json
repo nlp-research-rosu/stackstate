@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-29T14:02:08+00:00",
+ "run_at": "2026-11-29T23:02:11+00:00",
  "today": "2026-11-29",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -24,7 +24,9 @@
   "CVE-2026-90817"
  ],
  "errors": [],
- "added_incidents": [],
+ "added_incidents": [
+  "476 2026-11-29 New Balance Japan (other cause)"
+ ],
  "added_proofs": [],
  "archived": 0,
  "bugpipe": true,
