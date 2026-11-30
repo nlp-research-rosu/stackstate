@@ -1,6 +1,6 @@
 {
- "run_at": "2026-11-29T23:02:11+00:00",
- "today": "2026-11-29",
+ "run_at": "2026-11-30T16:43:31+00:00",
+ "today": "2026-11-30",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,11 +8,11 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 16,
+  "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 0,
-  "https://rss.arxiv.org/rss/cs.PL": 0,
-  "https://rss.arxiv.org/rss/cs.CR": 0
+  "https://rss.arxiv.org/rss/cs.LO": 37,
+  "https://rss.arxiv.org/rss/cs.PL": 20,
+  "https://rss.arxiv.org/rss/cs.CR": 104
  },
  "kev_skipped": [
   "CVE-2026-133469",
@@ -25,13 +25,19 @@
  ],
  "errors": [],
  "added_incidents": [
-  "476 2026-11-29 New Balance Japan (other cause)"
+  "477 2026-11-30 WordPress sites using the WP Rocket caching plugin (code flaw)",
+  "478 2026-11-30 Pacific Blue Cross (other cause)",
+  "479 2026-11-30 Jagex (RuneScape and Old School RuneScape players) (other cause)",
+  "480 2026-11-30 easyDNS (other cause)",
+  "481 2026-11-30 BilimClass (other cause)",
+  "482 2026-11-30 JERA (other cause)",
+  "483 2026-11-30 Czech government (digital government portals and digital ID service) (other cause)"
  ],
  "added_proofs": [],
- "archived": 0,
+ "archived": 3,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 107,
+ "news_items": 105,
  "llm": true,
  "in_focus": "462"
 }
