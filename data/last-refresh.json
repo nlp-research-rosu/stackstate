@@ -1,6 +1,6 @@
 {
- "run_at": "2026-11-30T16:43:31+00:00",
- "today": "2026-11-30",
+ "run_at": "2026-12-01T07:35:24+00:00",
+ "today": "2026-12-01",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -10,11 +10,12 @@
   "https://krebsonsecurity.com/feed/": 1,
   "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 37,
-  "https://rss.arxiv.org/rss/cs.PL": 20,
-  "https://rss.arxiv.org/rss/cs.CR": 104
+  "https://rss.arxiv.org/rss/cs.LO": 0,
+  "https://rss.arxiv.org/rss/cs.PL": 0,
+  "https://rss.arxiv.org/rss/cs.CR": 0
  },
  "kev_skipped": [
+  "CVE-2026-125160",
   "CVE-2026-133469",
   "CVE-2025-41450",
   "CVE-2023-25914",
@@ -25,16 +26,15 @@
  ],
  "errors": [],
  "added_incidents": [
-  "477 2026-11-30 WordPress sites using the WP Rocket caching plugin (code flaw)",
-  "478 2026-11-30 Pacific Blue Cross (other cause)",
-  "479 2026-11-30 Jagex (RuneScape and Old School RuneScape players) (other cause)",
-  "480 2026-11-30 easyDNS (other cause)",
-  "481 2026-11-30 BilimClass (other cause)",
-  "482 2026-11-30 JERA (other cause)",
-  "483 2026-11-30 Czech government (digital government portals and digital ID service) (other cause)"
+  "484 2026-11-30 Rejetto HTTP File Server (HFS) users (code flaw)",
+  "485 2026-11-30 Turnitin (other cause)",
+  "486 2026-11-30 dm (German drugstore retailer) customers (other cause)",
+  "487 2026-11-30 Ghanaian banks (dozens of banks in Ghana's financial system) (other cause)",
+  "488 2026-11-30 Cacti network monitoring users (code flaw)",
+  "489 2026-12-01 Global Affairs Canada (New Export Controls Online, NEXCOL) (other cause)"
  ],
  "added_proofs": [],
- "archived": 3,
+ "archived": 1,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 105,
