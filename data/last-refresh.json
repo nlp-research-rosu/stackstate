@@ -1,21 +1,20 @@
 {
- "run_at": "2026-12-01T07:35:24+00:00",
- "today": "2026-12-01",
+ "run_at": "2026-12-02T14:22:03+00:00",
+ "today": "2026-12-02",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
   "https://www.securityweek.com/feed/": 10,
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
-  "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 14,
+  "https://krebsonsecurity.com/feed/": 0,
+  "https://techcrunch.com/category/security/feed/": 15,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 0,
-  "https://rss.arxiv.org/rss/cs.PL": 0,
-  "https://rss.arxiv.org/rss/cs.CR": 0
+  "https://rss.arxiv.org/rss/cs.LO": 46,
+  "https://rss.arxiv.org/rss/cs.PL": 25,
+  "https://rss.arxiv.org/rss/cs.CR": 110
  },
  "kev_skipped": [
-  "CVE-2026-125160",
   "CVE-2026-133469",
   "CVE-2025-41450",
   "CVE-2023-25914",
@@ -26,18 +25,18 @@
  ],
  "errors": [],
  "added_incidents": [
-  "484 2026-11-30 Rejetto HTTP File Server (HFS) users (code flaw)",
-  "485 2026-11-30 Turnitin (other cause)",
-  "486 2026-11-30 dm (German drugstore retailer) customers (other cause)",
-  "487 2026-11-30 Ghanaian banks (dozens of banks in Ghana's financial system) (other cause)",
-  "488 2026-11-30 Cacti network monitoring users (code flaw)",
-  "489 2026-12-01 Global Affairs Canada (New Export Controls Online, NEXCOL) (other cause)"
+  "490 2026-11-30 TYPO3 CMS users (code flaw)",
+  "491 2026-12-01 iPhone users running older iOS versions (including WhatsApp users) (code flaw)",
+  "492 2026-12-02 INIT Cloud Solutions (other cause)",
+  "493 2026-12-02 Proliance Surgeons (other cause)",
+  "494 2026-12-02 Omni Insurance (other cause)",
+  "495 2026-12-02 Osaic Wealth (other cause)"
  ],
  "added_proofs": [],
- "archived": 1,
+ "archived": 7,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 105,
  "llm": true,
- "in_focus": "462"
+ "in_focus": "491"
 }
