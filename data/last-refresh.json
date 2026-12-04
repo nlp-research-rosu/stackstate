@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-03T18:41:34+00:00",
- "today": "2026-12-03",
+ "run_at": "2026-12-04T13:59:09+00:00",
+ "today": "2026-12-04",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,14 +8,13 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 18,
+  "https://techcrunch.com/category/security/feed/": 17,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 18,
-  "https://rss.arxiv.org/rss/cs.PL": 7,
-  "https://rss.arxiv.org/rss/cs.CR": 55
+  "https://rss.arxiv.org/rss/cs.LO": 42,
+  "https://rss.arxiv.org/rss/cs.PL": 15,
+  "https://rss.arxiv.org/rss/cs.CR": 88
  },
  "kev_skipped": [
-  "CVE-2026-87887",
   "CVE-2026-133469",
   "CVE-2025-41450",
   "CVE-2023-25914",
@@ -24,27 +23,27 @@
  ],
  "errors": [],
  "added_incidents": [
-  "496 2026-12-03 Microsoft Entra ID tenants (305 organizations) (other cause)",
-  "497 2026-12-03 Port of Rotterdam Authority (other cause)",
-  "498 2026-12-02 Perplexity (other cause)",
-  "499 2026-12-02 Foxconn (other cause)",
-  "500 2026-12-02 pCloud (pCloud Pass password manager users) (other cause)",
-  "501 2026-12-03 BRED Banque Populaire (other cause)",
-  "502 2026-12-03 Accenture (other cause)",
-  "503 2026-12-03 PyPI users (DevGating campaign) (other cause)",
-  "504 2026-12-03 Claude, Cursor and Cline users (fake MCP servers on GitHub) (other cause)",
-  "505 2026-12-03 European hospitality firms (other cause)",
-  "506 2026-12-03 U.S. and U.K. water, wastewater and energy organizations (other cause)",
-  "507 2026-12-01 Hugging Face and GitHub users (fake game cheat lures) (other cause)",
-  "508 2026-12-01 Azerbaijani civil society (families of political prisoners) (other cause)",
-  "509 2026-11-30 Owners of cheap Android TV boxes (GreedyRat botnet) (other cause)",
-  "510 2026-12-02 LifeStance (other cause)"
+  "511 2026-12-03 Acronis Backup users (code flaw)",
+  "512 2026-12-04 OpenEMR users (code flaw)",
+  "513 2026-12-04 Veeam users (code flaw)",
+  "514 2026-12-04 Woolworths Group (other cause)",
+  "515 2026-12-03 DoorDash (other cause)",
+  "516 2026-12-03 Facebook users who installed fake Meta Ads Manager apps (other cause)",
+  "517 2026-12-03 American Bar Association (other cause)",
+  "518 2026-12-04 Dozens of organizations in Russia and Belarus (other cause)",
+  "519 2026-12-04 Acquia (other cause)",
+  "520 2026-12-04 JetBrains TeamCity on-premises users (code flaw)",
+  "521 2026-12-03 Government organizations in Asia and Africa (Operation ShadowCloud) (other cause)",
+  "522 2026-12-02 Android users in Romania and the U.A.E. (TZRat) (other cause)"
  ],
- "added_proofs": [],
- "archived": 1,
+ "added_proofs": [
+  "93 RustCrypto aes crate (32-bit fixsliced AES-128)",
+  "94 TensorLean (production GPU kernels)"
+ ],
+ "archived": 2,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 109,
+ "news_items": 108,
  "llm": true,
- "in_focus": "491"
+ "in_focus": "515"
 }
