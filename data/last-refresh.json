@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-04T23:43:35+00:00",
- "today": "2026-12-04",
+ "run_at": "2026-12-05T14:07:40+00:00",
+ "today": "2026-12-05",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,15 +8,14 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 17,
+  "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 42,
-  "https://rss.arxiv.org/rss/cs.PL": 15,
-  "https://rss.arxiv.org/rss/cs.CR": 88
+  "https://rss.arxiv.org/rss/cs.LO": 0,
+  "https://rss.arxiv.org/rss/cs.PL": 0,
+  "https://rss.arxiv.org/rss/cs.CR": 0
  },
  "kev_skipped": [
   "CVE-2026-139934",
-  "CVE-2026-80325",
   "CVE-2026-80326",
   "CVE-2026-133469",
   "CVE-2025-41450",
@@ -26,16 +25,14 @@
  ],
  "errors": [],
  "added_incidents": [
-  "523 2026-12-04 G.SKILL (other cause)",
-  "524 2026-12-04 Roblox users (Roblox-themed YouTube malware campaign) (other cause)",
-  "525 2026-12-04 Texas Commission on Environmental Quality (other cause)",
-  "526 2026-12-04 Poland's National Public Health Institute (other cause)"
+  "527 2026-12-04 Ping Identity PingIDM users (code flaw)",
+  "528 2026-12-05 iPhone users in Italy (MySupport app / UltraMob spyware) (other cause)"
  ],
  "added_proofs": [],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 108,
+ "news_items": 105,
  "llm": true,
  "in_focus": "515"
 }
