@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T14:07:40+00:00",
+ "run_at": "2026-12-05T22:59:12+00:00",
  "today": "2026-12-05",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,7 +8,7 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 14,
+  "https://techcrunch.com/category/security/feed/": 15,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 0,
   "https://rss.arxiv.org/rss/cs.PL": 0,
@@ -25,14 +25,13 @@
  ],
  "errors": [],
  "added_incidents": [
-  "527 2026-12-04 Ping Identity PingIDM users (code flaw)",
-  "528 2026-12-05 iPhone users in Italy (MySupport app / UltraMob spyware) (other cause)"
+  "529 2026-12-05 Mixpanel (code flaw)"
  ],
  "added_proofs": [],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 105,
+ "news_items": 106,
  "llm": true,
  "in_focus": "515"
 }
