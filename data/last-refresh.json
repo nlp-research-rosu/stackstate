@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06T14:16:23+00:00",
+ "run_at": "2026-12-06T23:09:26+00:00",
  "today": "2026-12-06",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -24,9 +24,13 @@
   "CVE-2026-133968"
  ],
  "errors": [],
- "added_incidents": [],
+ "added_incidents": [
+  "530 2026-12-06 Liberty Mutual (other cause)",
+  "531 2026-12-06 Principal Financial Group (other cause)",
+  "532 2026-12-06 Monash IVF Group (other cause)"
+ ],
  "added_proofs": [],
- "archived": 1,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 102,
