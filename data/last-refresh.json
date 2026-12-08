@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-07T16:46:50+00:00",
- "today": "2026-12-07",
+ "run_at": "2026-12-08T05:35:03+00:00",
+ "today": "2026-12-08",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,37 +8,32 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 13,
+  "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 18,
-  "https://rss.arxiv.org/rss/cs.PL": 8,
-  "https://rss.arxiv.org/rss/cs.CR": 76
+  "https://rss.arxiv.org/rss/cs.LO": 0,
+  "https://rss.arxiv.org/rss/cs.PL": 0,
+  "https://rss.arxiv.org/rss/cs.CR": 0
  },
  "kev_skipped": [
   "CVE-2026-80326",
   "CVE-2026-133469",
   "CVE-2025-41450",
   "CVE-2023-25914",
-  "CVE-2023-25915",
-  "CVE-2026-133968"
+  "CVE-2023-25915"
  ],
  "errors": [],
  "added_incidents": [
-  "533 2026-12-04 Microsoft Azure API Management (APIM) users (code flaw)",
-  "534 2026-12-07 NRG Energy (Direct Energy subsidiary) (other cause)",
-  "535 2026-12-07 Microsoft Exchange Server (on-premises Outlook Web Access) users (code flaw)",
-  "536 2026-12-07 UN Refugee Agency (UNHCR) (other cause)",
-  "537 2026-12-07 Greece's Independent Authority for Public Revenue (myAADE tax portal) (other cause)",
-  "538 2026-12-07 LG Energy Solution (other cause)",
-  "539 2026-12-07 123 organizations in Pakistan, China and Sri Lanka (Patchwork campaigns) (other cause)"
+  "540 2026-12-07 GitHub users (fake Windows app repositories) (other cause)",
+  "541 2026-12-07 NHN Cloud (code flaw)",
+  "542 2026-12-07 HashiCorp (other cause)",
+  "543 2026-12-07 DoorDash (other cause)",
+  "544 2026-12-07 Apereo CAS server operators (three entities) (other cause)"
  ],
- "added_proofs": [
-  "95 VerifiedSCION"
- ],
- "archived": 2,
+ "added_proofs": [],
+ "archived": 6,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 104,
+ "news_items": 105,
  "llm": true,
- "in_focus": "535"
+ "in_focus": "543"
 }
