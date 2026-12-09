@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T02:24:55+00:00",
+ "run_at": "2026-12-09T18:45:32+00:00",
  "today": "2026-12-09",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -10,11 +10,14 @@
   "https://krebsonsecurity.com/feed/": 2,
   "https://techcrunch.com/category/security/feed/": 17,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 48,
-  "https://rss.arxiv.org/rss/cs.PL": 15,
-  "https://rss.arxiv.org/rss/cs.CR": 171
+  "https://rss.arxiv.org/rss/cs.LO": 22,
+  "https://rss.arxiv.org/rss/cs.PL": 14,
+  "https://rss.arxiv.org/rss/cs.CR": 83
  },
  "kev_skipped": [
+  "CVE-2026-145717",
+  "CVE-2026-144435",
+  "CVE-2026-131530",
   "CVE-2026-80326",
   "CVE-2026-133469",
   "CVE-2025-41450",
@@ -23,18 +26,15 @@
  ],
  "errors": [],
  "added_incidents": [
-  "545 2026-12-08 AGCO Corporation (PTx precision agriculture business) (other cause)",
-  "546 2026-12-08 ExtendThemes WordPress plugin users (eight plugins) (other cause)",
-  "547 2026-12-08 Texas Workforce Commission (TWC) (other cause)",
-  "548 2026-12-08 Nestlé (other cause)",
-  "549 2026-12-08 Australia Post (other cause)",
-  "550 2026-12-08 Woolworths Group (other cause)",
-  "551 2026-12-08 Fortra (Cobalt Strike) (other cause)",
-  "552 2026-12-08 Transnet Port Terminals (other cause)",
-  "553 2026-12-08 Latitude.sh (other cause)"
+  "554 2026-12-09 Microsoft .NET Framework users (code flaw)",
+  "555 2026-12-09 International Bank of Commerce (other cause)",
+  "556 2026-12-09 Democratic Party for the People (DPP), Japan (code flaw)",
+  "557 2026-12-09 Munich Re Group (other cause)",
+  "558 2026-12-09 Energy, defense, government and aviation organizations in Central Asia and the Caucasus (Caspian Raven campaign) (other cause)",
+  "559 2026-12-09 Operators of internet-exposed Rockwell Automation PLCs (water, wastewater, oil and gas, manufacturing sites) (other cause)"
  ],
  "added_proofs": [],
- "archived": 4,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 109,
