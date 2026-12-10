@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-09T18:45:32+00:00",
- "today": "2026-12-09",
+ "run_at": "2026-12-10T20:43:17+00:00",
+ "today": "2026-12-10",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,36 +8,38 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 17,
+  "https://techcrunch.com/category/security/feed/": 19,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 22,
-  "https://rss.arxiv.org/rss/cs.PL": 14,
-  "https://rss.arxiv.org/rss/cs.CR": 83
+  "https://rss.arxiv.org/rss/cs.PL": 15,
+  "https://rss.arxiv.org/rss/cs.CR": 63
  },
  "kev_skipped": [
+  "CVE-2026-105519",
   "CVE-2026-145717",
-  "CVE-2026-144435",
-  "CVE-2026-131530",
-  "CVE-2026-80326",
-  "CVE-2026-133469",
-  "CVE-2025-41450",
-  "CVE-2023-25914",
-  "CVE-2023-25915"
+  "CVE-2026-80326"
  ],
  "errors": [],
  "added_incidents": [
-  "554 2026-12-09 Microsoft .NET Framework users (code flaw)",
-  "555 2026-12-09 International Bank of Commerce (other cause)",
-  "556 2026-12-09 Democratic Party for the People (DPP), Japan (code flaw)",
-  "557 2026-12-09 Munich Re Group (other cause)",
-  "558 2026-12-09 Energy, defense, government and aviation organizations in Central Asia and the Caucasus (Caspian Raven campaign) (other cause)",
-  "559 2026-12-09 Operators of internet-exposed Rockwell Automation PLCs (water, wastewater, oil and gas, manufacturing sites) (other cause)"
+  "560 2026-12-10 Fortinet FortiAnalyzer and FortiManager users (code flaw)",
+  "561 2026-12-10 Palo Alto Networks PAN-OS users (code flaw)",
+  "562 2026-12-09 Linux Kernel users (code flaw)",
+  "563 2026-12-09 F5 AI Guardrails and Red Team users (code flaw)",
+  "564 2026-12-09 Cisco Secure Email Gateway users (code flaw)",
+  "565 2026-12-10 Microsoft Internet Information Services (IIS) users (code flaw)",
+  "566 2026-12-10 FBI (other cause)",
+  "567 2026-12-10 Maryland unemployment system (other cause)",
+  "568 2026-12-09 Cryptocurrency users (ClickFix OpenCode campaign) (other cause)",
+  "569 2026-12-10 F5 BIG-IP APM users (code flaw)",
+  "570 2026-12-10 Ivanti IT Service Management (ITSM) users (code flaw)"
  ],
- "added_proofs": [],
- "archived": 0,
+ "added_proofs": [
+  "96 LePallas (TPU Pallas kernels)"
+ ],
+ "archived": 4,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 109,
+ "news_items": 111,
  "llm": true,
  "in_focus": "543"
 }
