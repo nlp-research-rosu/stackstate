@@ -1,45 +1,46 @@
 {
- "run_at": "2026-12-10T20:43:17+00:00",
- "today": "2026-12-10",
+ "run_at": "2026-12-11T21:50:17+00:00",
+ "today": "2026-12-11",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
   "https://www.securityweek.com/feed/": 10,
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
-  "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 19,
+  "https://krebsonsecurity.com/feed/": 3,
+  "https://techcrunch.com/category/security/feed/": 17,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 22,
-  "https://rss.arxiv.org/rss/cs.PL": 15,
-  "https://rss.arxiv.org/rss/cs.CR": 63
+  "https://rss.arxiv.org/rss/cs.LO": 23,
+  "https://rss.arxiv.org/rss/cs.PL": 7,
+  "https://rss.arxiv.org/rss/cs.CR": 73
  },
  "kev_skipped": [
-  "CVE-2026-105519",
   "CVE-2026-145717",
   "CVE-2026-80326"
  ],
  "errors": [],
  "added_incidents": [
-  "560 2026-12-10 Fortinet FortiAnalyzer and FortiManager users (code flaw)",
-  "561 2026-12-10 Palo Alto Networks PAN-OS users (code flaw)",
-  "562 2026-12-09 Linux Kernel users (code flaw)",
-  "563 2026-12-09 F5 AI Guardrails and Red Team users (code flaw)",
-  "564 2026-12-09 Cisco Secure Email Gateway users (code flaw)",
-  "565 2026-12-10 Microsoft Internet Information Services (IIS) users (code flaw)",
-  "566 2026-12-10 FBI (other cause)",
-  "567 2026-12-10 Maryland unemployment system (other cause)",
-  "568 2026-12-09 Cryptocurrency users (ClickFix OpenCode campaign) (other cause)",
-  "569 2026-12-10 F5 BIG-IP APM users (code flaw)",
-  "570 2026-12-10 Ivanti IT Service Management (ITSM) users (code flaw)"
+  "571 2026-12-11 Vite users (code flaw)",
+  "572 2026-12-10 Microsoft Windows users (code flaw)",
+  "573 2026-12-11 Ryanair (other cause)",
+  "574 2026-12-11 Czech Ministry of the Interior (other cause)",
+  "575 2026-12-11 GitHub (other cause)",
+  "576 2026-12-11 US Cyber Command (USCYBERCOM) (other cause)",
+  "577 2026-12-10 Fortinet FortiGate firewall operators (238 devices in 27 countries) (other cause)",
+  "578 2026-12-11 Principal Financial Group (other cause)",
+  "579 2026-12-11 US state unemployment systems (multiple states) (other cause)",
+  "580 2026-12-11 Immigration and passport systems of six countries (code flaw)",
+  "581 2026-12-11 Changi Airport (other cause)",
+  "582 2026-12-11 Avant (other cause)",
+  "583 2026-12-11 Microsoft SharePoint Server users (code flaw)",
+  "584 2026-12-11 Natthaphong Ruengpanyawut (Thai opposition leader) (other cause)",
+  "585 2026-12-11 Online banking users on Windows (WalletLink malicious Chrome extension) (other cause)"
  ],
- "added_proofs": [
-  "96 LePallas (TPU Pallas kernels)"
- ],
- "archived": 4,
+ "added_proofs": [],
+ "archived": 2,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 111,
+ "news_items": 110,
  "llm": true,
  "in_focus": "543"
 }
