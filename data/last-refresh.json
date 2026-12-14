@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-13T19:48:58+00:00",
- "today": "2026-12-13",
+ "run_at": "2026-12-14T22:13:01+00:00",
+ "today": "2026-12-14",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -10,9 +10,9 @@
   "https://krebsonsecurity.com/feed/": 2,
   "https://techcrunch.com/category/security/feed/": 13,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 0,
-  "https://rss.arxiv.org/rss/cs.PL": 0,
-  "https://rss.arxiv.org/rss/cs.CR": 0
+  "https://rss.arxiv.org/rss/cs.LO": 24,
+  "https://rss.arxiv.org/rss/cs.PL": 9,
+  "https://rss.arxiv.org/rss/cs.CR": 69
  },
  "kev_skipped": [
   "CVE-2026-145717",
@@ -20,10 +20,22 @@
  ],
  "errors": [],
  "added_incidents": [
-  "589 2026-12-13 Tibetan organizations (StormBamboo Nepal-Tibet flood lure campaign) (other cause)"
+  "590 2026-12-14 WordPress sites using the Popup Maker plugin (other cause)",
+  "591 2026-12-14 Mailbird (other cause)",
+  "592 2026-12-14 Microsoft 365 users (SoftSeal brand-spoofing phishing campaign) (code flaw)",
+  "593 2026-12-14 Deloitte (other cause)",
+  "594 2026-12-14 Moscow film school (other cause)",
+  "595 2026-12-14 RadNet (other cause)",
+  "596 2026-12-14 MedCom Solutions (other cause)",
+  "597 2026-12-14 APEXX Global (customers of three European airlines) (other cause)",
+  "598 2026-12-14 UK Atomic Energy Authority (UKAEA) (other cause)",
+  "599 2026-12-14 Zotero MCP Server (zotero-mcp-server users) (other cause)",
+  "600 2026-12-14 Mitel MiCollab and MiVoice Business SVI users (code flaw)"
  ],
- "added_proofs": [],
- "archived": 0,
+ "added_proofs": [
+  "97 Asterinas RCU reclamation"
+ ],
+ "archived": 1,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 105,
