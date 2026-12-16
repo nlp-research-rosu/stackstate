@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T00:58:35+00:00",
+ "run_at": "2026-12-16T15:52:48+00:00",
  "today": "2026-12-16",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -7,41 +7,36 @@
   "https://www.securityweek.com/feed/": 10,
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
-  "https://krebsonsecurity.com/feed/": 2,
+  "https://krebsonsecurity.com/feed/": 3,
   "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 57,
-  "https://rss.arxiv.org/rss/cs.PL": 20,
-  "https://rss.arxiv.org/rss/cs.CR": 154
+  "https://rss.arxiv.org/rss/cs.LO": 24,
+  "https://rss.arxiv.org/rss/cs.PL": 16,
+  "https://rss.arxiv.org/rss/cs.CR": 74
  },
  "kev_skipped": [
   "CVE-2026-142119",
-  "CVE-2026-123903",
   "CVE-2026-145717",
   "CVE-2026-80326"
  ],
  "errors": [],
  "added_incidents": [
-  "601 2026-12-15 Redsys (other cause)",
-  "602 2026-12-15 DEUTZ (SerDia diagnostic software users) (other cause)",
-  "603 2026-12-15 Microsoft 365 users (Hostile Harbor phishing kit, 265 organizations) (other cause)",
-  "604 2026-12-15 Woolworths Group (other cause)",
-  "605 2026-12-15 Barnes & Noble (other cause)",
-  "606 2026-12-15 MetLife (other cause)",
-  "607 2026-12-15 bex-co/bex repository (other cause)",
-  "608 2026-12-15 Citrix NetScaler SVM users (code flaw)",
-  "609 2026-12-15 Banco do Brasil corporate customers (malicious Firefox extensions) (other cause)",
-  "610 2026-12-15 Allstate (other cause)",
-  "611 2026-12-14 US government websites (dozens of domains) (code flaw)"
+  "612 2026-12-15 Broadcom VMware vCenter Server users (code flaw)",
+  "613 2026-12-16 ONLYOFFICE Workspace users (code flaw)",
+  "614 2026-12-16 VMware Tools users (code flaw)",
+  "615 2026-12-16 Fortinet FortiWeb users (code flaw)",
+  "616 2026-12-16 Athene (other cause)",
+  "617 2026-12-16 SAP NetWeaver AS ABAP users (code flaw)",
+  "618 2026-12-16 Acronis Backup plugin for cPanel & WHM users (code flaw)",
+  "619 2026-12-16 Redis (other cause)"
  ],
  "added_proofs": [
-  "98 BEEFY justification protocol (Polkadot)",
-  "99 Agentic verification of unsafe Rust raw-pointer code"
+  "100 Confidential Consortium Framework (CCF)"
  ],
- "archived": 5,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 106,
+ "news_items": 107,
  "llm": true,
  "in_focus": "606"
 }
