@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-14T22:13:01+00:00",
- "today": "2026-12-14",
+ "run_at": "2026-12-16T00:58:35+00:00",
+ "today": "2026-12-16",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,37 +8,40 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 13,
+  "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 24,
-  "https://rss.arxiv.org/rss/cs.PL": 9,
-  "https://rss.arxiv.org/rss/cs.CR": 69
+  "https://rss.arxiv.org/rss/cs.LO": 57,
+  "https://rss.arxiv.org/rss/cs.PL": 20,
+  "https://rss.arxiv.org/rss/cs.CR": 154
  },
  "kev_skipped": [
+  "CVE-2026-142119",
+  "CVE-2026-123903",
   "CVE-2026-145717",
   "CVE-2026-80326"
  ],
  "errors": [],
  "added_incidents": [
-  "590 2026-12-14 WordPress sites using the Popup Maker plugin (other cause)",
-  "591 2026-12-14 Mailbird (other cause)",
-  "592 2026-12-14 Microsoft 365 users (SoftSeal brand-spoofing phishing campaign) (code flaw)",
-  "593 2026-12-14 Deloitte (other cause)",
-  "594 2026-12-14 Moscow film school (other cause)",
-  "595 2026-12-14 RadNet (other cause)",
-  "596 2026-12-14 MedCom Solutions (other cause)",
-  "597 2026-12-14 APEXX Global (customers of three European airlines) (other cause)",
-  "598 2026-12-14 UK Atomic Energy Authority (UKAEA) (other cause)",
-  "599 2026-12-14 Zotero MCP Server (zotero-mcp-server users) (other cause)",
-  "600 2026-12-14 Mitel MiCollab and MiVoice Business SVI users (code flaw)"
+  "601 2026-12-15 Redsys (other cause)",
+  "602 2026-12-15 DEUTZ (SerDia diagnostic software users) (other cause)",
+  "603 2026-12-15 Microsoft 365 users (Hostile Harbor phishing kit, 265 organizations) (other cause)",
+  "604 2026-12-15 Woolworths Group (other cause)",
+  "605 2026-12-15 Barnes & Noble (other cause)",
+  "606 2026-12-15 MetLife (other cause)",
+  "607 2026-12-15 bex-co/bex repository (other cause)",
+  "608 2026-12-15 Citrix NetScaler SVM users (code flaw)",
+  "609 2026-12-15 Banco do Brasil corporate customers (malicious Firefox extensions) (other cause)",
+  "610 2026-12-15 Allstate (other cause)",
+  "611 2026-12-14 US government websites (dozens of domains) (code flaw)"
  ],
  "added_proofs": [
-  "97 Asterinas RCU reclamation"
+  "98 BEEFY justification protocol (Polkadot)",
+  "99 Agentic verification of unsafe Rust raw-pointer code"
  ],
- "archived": 1,
+ "archived": 5,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 105,
+ "news_items": 106,
  "llm": true,
- "in_focus": "543"
+ "in_focus": "606"
 }
