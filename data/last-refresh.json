@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T15:52:48+00:00",
+ "run_at": "2026-12-16T23:22:44+00:00",
  "today": "2026-12-16",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,35 +8,50 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 3,
-  "https://techcrunch.com/category/security/feed/": 14,
+  "https://techcrunch.com/category/security/feed/": 15,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 24,
   "https://rss.arxiv.org/rss/cs.PL": 16,
   "https://rss.arxiv.org/rss/cs.CR": 74
  },
  "kev_skipped": [
+  "CVE-2022-32793",
+  "CVE-2022-26771",
+  "CVE-2024-3157",
+  "CVE-2025-29927",
+  "CVE-2026-86934",
+  "CVE-2026-58072",
+  "CVE-2026-58073",
+  "CVE-2026-41225",
+  "CVE-2025-54249",
+  "CVE-2025-4576",
+  "CVE-2025-4123",
+  "CVE-2025-4388",
+  "CVE-2025-46337",
+  "CVE-2024-38474",
+  "CVE-2024-25608",
+  "CVE-2024-37152",
+  "CVE-2023-45648",
+  "CVE-2022-0342",
   "CVE-2026-142119",
   "CVE-2026-145717",
   "CVE-2026-80326"
  ],
  "errors": [],
  "added_incidents": [
-  "612 2026-12-15 Broadcom VMware vCenter Server users (code flaw)",
-  "613 2026-12-16 ONLYOFFICE Workspace users (code flaw)",
-  "614 2026-12-16 VMware Tools users (code flaw)",
-  "615 2026-12-16 Fortinet FortiWeb users (code flaw)",
-  "616 2026-12-16 Athene (other cause)",
-  "617 2026-12-16 SAP NetWeaver AS ABAP users (code flaw)",
-  "618 2026-12-16 Acronis Backup plugin for cPanel & WHM users (code flaw)",
-  "619 2026-12-16 Redis (other cause)"
+  "620 2026-12-16 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software users (code flaw)",
+  "621 2026-12-16 Microsoft Windows users (code flaw)",
+  "622 2026-12-16 OMEGA (code flaw)",
+  "623 2026-12-16 Hostelworld (code flaw)",
+  "624 2026-12-16 Resy (other cause)",
+  "625 2026-12-16 City of Omaha and Douglas County (other cause)",
+  "626 2026-12-16 Julia programming language project (other cause)"
  ],
- "added_proofs": [
-  "100 Confidential Consortium Framework (CCF)"
- ],
+ "added_proofs": [],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 107,
+ "news_items": 108,
  "llm": true,
  "in_focus": "606"
 }
