@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-16T23:22:44+00:00",
- "today": "2026-12-16",
+ "run_at": "2026-12-17T11:31:33+00:00",
+ "today": "2026-12-17",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -10,9 +10,9 @@
   "https://krebsonsecurity.com/feed/": 3,
   "https://techcrunch.com/category/security/feed/": 15,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 24,
-  "https://rss.arxiv.org/rss/cs.PL": 16,
-  "https://rss.arxiv.org/rss/cs.CR": 74
+  "https://rss.arxiv.org/rss/cs.LO": 27,
+  "https://rss.arxiv.org/rss/cs.PL": 5,
+  "https://rss.arxiv.org/rss/cs.CR": 85
  },
  "kev_skipped": [
   "CVE-2022-32793",
@@ -39,19 +39,20 @@
  ],
  "errors": [],
  "added_incidents": [
-  "620 2026-12-16 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software users (code flaw)",
-  "621 2026-12-16 Microsoft Windows users (code flaw)",
-  "622 2026-12-16 OMEGA (code flaw)",
-  "623 2026-12-16 Hostelworld (code flaw)",
-  "624 2026-12-16 Resy (other cause)",
-  "625 2026-12-16 City of Omaha and Douglas County (other cause)",
-  "626 2026-12-16 Julia programming language project (other cause)"
+  "627 2026-12-16 U.S. Department of Justice (code flaw)",
+  "628 2026-12-17 AuroraEx investment platform victims (other cause)",
+  "629 2026-12-17 Abbott (Cancer Diagnostics business, formerly Exact Sciences) (other cause)",
+  "630 2026-12-16 Trend Micro (code flaw)",
+  "631 2026-12-16 Missouri and Virginia unemployment insurance portals (other cause)",
+  "632 2026-12-17 Barracuda Email Security Gateway users (code flaw)",
+  "633 2026-12-17 Government, investment and energy organizations in the UAE and Saudi Arabia (TA393 campaign) (other cause)",
+  "634 2026-12-17 Drupal sites using the core JSON:API module (code flaw)"
  ],
  "added_proofs": [],
- "archived": 0,
+ "archived": 3,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 108,
  "llm": true,
- "in_focus": "606"
+ "in_focus": "629"
 }
