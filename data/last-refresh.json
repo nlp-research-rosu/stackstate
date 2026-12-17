@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T11:31:33+00:00",
+ "run_at": "2026-12-17T21:01:51+00:00",
  "today": "2026-12-17",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,13 +8,16 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 3,
-  "https://techcrunch.com/category/security/feed/": 15,
+  "https://techcrunch.com/category/security/feed/": 16,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 27,
   "https://rss.arxiv.org/rss/cs.PL": 5,
   "https://rss.arxiv.org/rss/cs.CR": 85
  },
  "kev_skipped": [
+  "CVE-2026-151754",
+  "CVE-2026-154269",
+  "CVE-2026-133146",
   "CVE-2022-32793",
   "CVE-2022-26771",
   "CVE-2024-3157",
@@ -39,20 +42,15 @@
  ],
  "errors": [],
  "added_incidents": [
-  "627 2026-12-16 U.S. Department of Justice (code flaw)",
-  "628 2026-12-17 AuroraEx investment platform victims (other cause)",
-  "629 2026-12-17 Abbott (Cancer Diagnostics business, formerly Exact Sciences) (other cause)",
-  "630 2026-12-16 Trend Micro (code flaw)",
-  "631 2026-12-16 Missouri and Virginia unemployment insurance portals (other cause)",
-  "632 2026-12-17 Barracuda Email Security Gateway users (code flaw)",
-  "633 2026-12-17 Government, investment and energy organizations in the UAE and Saudi Arabia (TA393 campaign) (other cause)",
-  "634 2026-12-17 Drupal sites using the core JSON:API module (code flaw)"
+  "635 2026-12-17 Booking.com (other cause)",
+  "636 2026-12-17 WeChat for Android users (Candiru zero-click exploit) (code flaw)",
+  "637 2026-12-17 Government of Alberta, Canada (other cause)"
  ],
  "added_proofs": [],
- "archived": 3,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 108,
+ "news_items": 109,
  "llm": true,
- "in_focus": "629"
+ "in_focus": "637"
 }
