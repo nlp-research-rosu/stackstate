@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T11:03:26+00:00",
+ "run_at": "2026-12-18T21:00:31+00:00",
  "today": "2026-12-18",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,14 +8,13 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 3,
-  "https://techcrunch.com/category/security/feed/": 13,
+  "https://techcrunch.com/category/security/feed/": 14,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 19,
   "https://rss.arxiv.org/rss/cs.PL": 12,
   "https://rss.arxiv.org/rss/cs.CR": 90
  },
  "kev_skipped": [
-  "CVE-2026-154269",
   "CVE-2022-32793",
   "CVE-2022-26771",
   "CVE-2024-3157",
@@ -35,27 +34,32 @@
   "CVE-2023-45648",
   "CVE-2022-0342",
   "CVE-2026-142119",
-  "CVE-2026-145717",
-  "CVE-2026-80326"
+  "CVE-2026-145717"
  ],
  "errors": [],
  "added_incidents": [
-  "638 2026-12-17 Barracuda Networks Email Security Gateway (ESG) users (code flaw)",
-  "639 2026-12-17 Ping Identity PingAM users (code flaw)",
-  "640 2026-12-18 Deloitte (other cause)",
-  "641 2026-12-18 SonicWall SMA 1000 Series appliance users (code flaw)",
-  "642 2026-12-18 1Password (other cause)",
-  "643 2026-12-18 Customers of some 40 US and UK banks (Chase, Wells Fargo, Bank of America, USAA, Barclays, Santander and others) (other cause)",
-  "644 2026-12-18 ServiceNow AI Platform users (code flaw)",
-  "645 2026-12-17 Eight websites hit by WebRTC skimmer (jsDelivr and Lowe's CDNs abused) (other cause)"
+  "646 2026-12-18 Acronis Backup users (code flaw)",
+  "647 2026-12-18 Acronis Backup users (code flaw)",
+  "648 2026-12-18 Mitel MiCollab users (code flaw)",
+  "649 2026-12-18 Mitel MiCollab users (code flaw)",
+  "650 2026-12-18 Mitel MiCollab and MiVoice users (code flaw)",
+  "651 2026-12-18 Mitel MiCollab users (code flaw)",
+  "652 2026-12-18 Mitel MiCollab users (code flaw)",
+  "653 2026-12-18 Mitel MiCollab users (code flaw)",
+  "654 2026-12-18 Mitel MiCollab users (code flaw)",
+  "655 2026-12-18 Mitel MiCollab users (code flaw)",
+  "656 2026-12-17 Drupal Core users (code flaw)",
+  "657 2026-12-09 Microsoft Exchange Server users (Outlook Web Access) (code flaw)",
+  "658 2026-12-18 Orlen (other cause)",
+  "659 2026-12-18 Tauron (other cause)",
+  "660 2026-12-18 HM Revenue & Customs (HMRC) (code flaw)",
+  "661 2026-12-18 AdvancedMD (other cause)"
  ],
- "added_proofs": [
-  "101 xv6 OS kernel (RISC-V) via MachCSL"
- ],
- "archived": 3,
+ "added_proofs": [],
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 106,
+ "news_items": 107,
  "llm": true,
- "in_focus": "640"
+ "in_focus": "660"
 }
