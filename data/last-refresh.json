@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:33:59+00:00",
+ "run_at": "2026-12-19T20:09:22+00:00",
  "today": "2026-12-19",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -38,9 +38,9 @@
  ],
  "errors": [],
  "added_incidents": [
-  "662 2026-12-18 Quest Diagnostics (other cause)",
-  "663 2026-12-18 FreshBooks (other cause)",
-  "664 2026-12-19 Facebook users who installed fake Meta Muse apps from Apple's App Store (other cause)"
+  "665 2026-12-19 Users of OpenAI Codex and Anthropic Claude Code GitHub repositories (fake-fix comment campaign) (other cause)",
+  "666 2026-12-19 Konami (Konami Style online store) (other cause)",
+  "667 2026-12-18 Think-tank fellows, former officials and outside experts (fake Atlantic Council and CBS News sites campaign) (other cause)"
  ],
  "added_proofs": [],
  "archived": 0,
