@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-18T21:00:31+00:00",
- "today": "2026-12-18",
+ "run_at": "2026-12-19T10:33:59+00:00",
+ "today": "2026-12-19",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,11 +8,11 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 3,
-  "https://techcrunch.com/category/security/feed/": 14,
+  "https://techcrunch.com/category/security/feed/": 12,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 19,
-  "https://rss.arxiv.org/rss/cs.PL": 12,
-  "https://rss.arxiv.org/rss/cs.CR": 90
+  "https://rss.arxiv.org/rss/cs.LO": 0,
+  "https://rss.arxiv.org/rss/cs.PL": 0,
+  "https://rss.arxiv.org/rss/cs.CR": 0
  },
  "kev_skipped": [
   "CVE-2022-32793",
@@ -38,28 +38,15 @@
  ],
  "errors": [],
  "added_incidents": [
-  "646 2026-12-18 Acronis Backup users (code flaw)",
-  "647 2026-12-18 Acronis Backup users (code flaw)",
-  "648 2026-12-18 Mitel MiCollab users (code flaw)",
-  "649 2026-12-18 Mitel MiCollab users (code flaw)",
-  "650 2026-12-18 Mitel MiCollab and MiVoice users (code flaw)",
-  "651 2026-12-18 Mitel MiCollab users (code flaw)",
-  "652 2026-12-18 Mitel MiCollab users (code flaw)",
-  "653 2026-12-18 Mitel MiCollab users (code flaw)",
-  "654 2026-12-18 Mitel MiCollab users (code flaw)",
-  "655 2026-12-18 Mitel MiCollab users (code flaw)",
-  "656 2026-12-17 Drupal Core users (code flaw)",
-  "657 2026-12-09 Microsoft Exchange Server users (Outlook Web Access) (code flaw)",
-  "658 2026-12-18 Orlen (other cause)",
-  "659 2026-12-18 Tauron (other cause)",
-  "660 2026-12-18 HM Revenue & Customs (HMRC) (code flaw)",
-  "661 2026-12-18 AdvancedMD (other cause)"
+  "662 2026-12-18 Quest Diagnostics (other cause)",
+  "663 2026-12-18 FreshBooks (other cause)",
+  "664 2026-12-19 Facebook users who installed fake Meta Muse apps from Apple's App Store (other cause)"
  ],
  "added_proofs": [],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 107,
+ "news_items": 105,
  "llm": true,
  "in_focus": "660"
 }
