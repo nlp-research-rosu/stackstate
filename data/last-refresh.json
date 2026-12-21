@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T12:48:27+00:00",
+ "run_at": "2026-12-21T23:30:02+00:00",
  "today": "2026-12-21",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -7,8 +7,8 @@
   "https://www.securityweek.com/feed/": 10,
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
-  "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 9,
+  "https://krebsonsecurity.com/feed/": 3,
+  "https://techcrunch.com/category/security/feed/": 10,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 21,
   "https://rss.arxiv.org/rss/cs.PL": 11,
@@ -38,17 +38,22 @@
  ],
  "errors": [],
  "added_incidents": [
-  "668 2026-12-21 Eurostar (other cause)",
-  "669 2026-12-20 Keycloak users (code flaw)",
-  "670 2026-12-21 Guitar Center (other cause)",
-  "671 2026-12-21 Native Instruments (other cause)",
-  "672 2026-12-21 Binance (other cause)"
+  "673 2026-12-21 Yazio (other cause)",
+  "674 2026-12-21 LastPass users (other cause)",
+  "675 2026-12-21 Coinbase (other cause)",
+  "676 2026-12-21 Nestlé (other cause)",
+  "677 2026-12-21 Libya Telecom and Technology (LTT) (other cause)",
+  "678 2026-12-21 About 290 organizations in nearly 60 countries, including US semiconductor makers, federal agencies and media (ARTEX campaign) (other cause)",
+  "679 2026-12-22 Ivanti (cloud ITSM customers) (other cause)",
+  "680 2026-12-21 Targets in Belarus (Silver Fox ValleyRAT campaign) (other cause)",
+  "681 2026-12-21 skills.sh users (AI coding agent skill directory) (other cause)",
+  "682 2026-12-21 Gemini CLI, Genesis, tRPC and other open-source projects (other cause)"
  ],
  "added_proofs": [],
- "archived": 1,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 101,
+ "news_items": 103,
  "llm": true,
  "in_focus": "672"
 }
