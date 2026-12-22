@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T12:30:12+00:00",
+ "run_at": "2026-12-22T21:51:11+00:00",
  "today": "2026-12-22",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -38,13 +38,16 @@
  ],
  "errors": [],
  "added_incidents": [
-  "683 2026-12-22 Apple iOS and iPadOS users (code flaw)",
-  "684 2026-12-22 AdvancedMD (other cause)",
-  "685 2026-12-22 iPhone users on vulnerable iOS versions (Coruna and DarkSword exploit kits) (code flaw)",
-  "686 2026-12-22 Click (formerly ClickDimensions) (other cause)"
+  "687 2026-12-22 Dicker Data (other cause)",
+  "688 2026-12-22 United States Postal Service (USPS) (other cause)",
+  "689 2026-12-22 UK Labour Party (other cause)",
+  "690 2026-12-22 Yodeck (other cause)",
+  "691 2026-12-22 World Wide Web Consortium (W3C) (code flaw)",
+  "692 2026-12-22 Microsoft 365 users (Demon Cookies AitM phishing kit campaign) (other cause)",
+  "693 2026-12-22 PyMilvus (Zilliz Milvus Python SDK) users (other cause)"
  ],
  "added_proofs": [],
- "archived": 3,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 102,
