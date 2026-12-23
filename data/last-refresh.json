@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-22T21:51:11+00:00",
- "today": "2026-12-22",
+ "run_at": "2026-12-23T12:05:39+00:00",
+ "today": "2026-12-23",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -10,9 +10,9 @@
   "https://krebsonsecurity.com/feed/": 2,
   "https://techcrunch.com/category/security/feed/": 10,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 29,
-  "https://rss.arxiv.org/rss/cs.PL": 19,
-  "https://rss.arxiv.org/rss/cs.CR": 158
+  "https://rss.arxiv.org/rss/cs.LO": 25,
+  "https://rss.arxiv.org/rss/cs.PL": 15,
+  "https://rss.arxiv.org/rss/cs.CR": 85
  },
  "kev_skipped": [
   "CVE-2022-32793",
@@ -38,16 +38,17 @@
  ],
  "errors": [],
  "added_incidents": [
-  "687 2026-12-22 Dicker Data (other cause)",
-  "688 2026-12-22 United States Postal Service (USPS) (other cause)",
-  "689 2026-12-22 UK Labour Party (other cause)",
-  "690 2026-12-22 Yodeck (other cause)",
-  "691 2026-12-22 World Wide Web Consortium (W3C) (code flaw)",
-  "692 2026-12-22 Microsoft 365 users (Demon Cookies AitM phishing kit campaign) (other cause)",
-  "693 2026-12-22 PyMilvus (Zilliz Milvus Python SDK) users (other cause)"
+  "694 2026-12-23 Voya Financial (other cause)",
+  "695 2026-12-23 ServiceNow AI Platform users (code flaw)",
+  "696 2026-12-23 Sompo Japan Insurance (other cause)",
+  "697 2026-12-23 Trellix HX appliance users (code flaw)",
+  "698 2026-12-23 ScyllaDB (Scylla Cloud) (other cause)"
  ],
- "added_proofs": [],
- "archived": 0,
+ "added_proofs": [
+  "102 pKVM (protected KVM) hypervisor",
+  "103 sail-x86"
+ ],
+ "archived": 3,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 102,
