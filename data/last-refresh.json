@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-23T12:05:39+00:00",
+ "run_at": "2026-12-23T21:52:14+00:00",
  "today": "2026-12-23",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,13 +8,17 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 10,
+  "https://techcrunch.com/category/security/feed/": 12,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 25,
   "https://rss.arxiv.org/rss/cs.PL": 15,
   "https://rss.arxiv.org/rss/cs.CR": 85
  },
  "kev_skipped": [
+  "CVE-2026-156442",
+  "CVE-2026-156441",
+  "CVE-2026-125615",
+  "CVE-2026-144980",
   "CVE-2022-32793",
   "CVE-2022-26771",
   "CVE-2024-3157",
@@ -38,20 +42,22 @@
  ],
  "errors": [],
  "added_incidents": [
-  "694 2026-12-23 Voya Financial (other cause)",
-  "695 2026-12-23 ServiceNow AI Platform users (code flaw)",
-  "696 2026-12-23 Sompo Japan Insurance (other cause)",
-  "697 2026-12-23 Trellix HX appliance users (code flaw)",
-  "698 2026-12-23 ScyllaDB (Scylla Cloud) (other cause)"
+  "699 2026-12-23 Casio (other cause)",
+  "700 2026-12-23 DigiCert and Barnes & Noble (other cause)",
+  "701 2026-12-23 itch.io (other cause)",
+  "702 2026-12-23 City of Omaha (other cause)",
+  "703 2026-12-23 Fidelity International (UK) (other cause)",
+  "704 2026-12-23 Cegid (other cause)",
+  "705 2026-12-23 More than 130 aerospace and defense organizations in the US and Europe (other cause)",
+  "706 2026-12-23 Five gaming and software download sites (Vimm's Lair, MyRealGames, Ziperto and others) (other cause)",
+  "707 2026-12-23 Redis (other cause)",
+  "708 2026-12-23 Nine news sites including Khaleej Times (code flaw)"
  ],
- "added_proofs": [
-  "102 pKVM (protected KVM) hypervisor",
-  "103 sail-x86"
- ],
- "archived": 3,
+ "added_proofs": [],
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 102,
+ "news_items": 104,
  "llm": true,
  "in_focus": "672"
 }
