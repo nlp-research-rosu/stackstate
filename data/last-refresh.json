@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T12:14:35+00:00",
+ "run_at": "2026-12-24T21:53:41+00:00",
  "today": "2026-12-24",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,7 +8,7 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 11,
+  "https://techcrunch.com/category/security/feed/": 12,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 19,
   "https://rss.arxiv.org/rss/cs.PL": 12,
@@ -39,15 +39,17 @@
  ],
  "errors": [],
  "added_incidents": [
-  "709 2026-12-23 Quantum CatDV users (code flaw)",
-  "710 2026-12-23 Quantum CatDV users (code flaw)",
-  "711 2026-12-23 Small and medium businesses using corporate WhatsApp accounts in Asia-Pacific (WA Sync malware campaign) (other cause)"
+  "712 2026-12-24 NHG Health (other cause)",
+  "713 2026-12-24 KFC Japan (other cause)",
+  "714 2026-12-24 PaperCut NG and MF server users (code flaw)",
+  "715 2026-12-24 Movable Type users (code flaw)",
+  "716 2026-12-24 More than 300 payment pages including tax, social security, parking fine and utility portals (card-skimming loader campaign) (other cause)"
  ],
  "added_proofs": [],
- "archived": 4,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 103,
+ "news_items": 104,
  "llm": true,
  "in_focus": "672"
 }
