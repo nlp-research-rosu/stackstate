@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T12:00:11+00:00",
+ "run_at": "2026-12-25T21:53:54+00:00",
  "today": "2026-12-25",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -39,13 +39,11 @@
  ],
  "errors": [],
  "added_incidents": [
-  "717 2026-12-25 Eclipse Adoptium (Eclipse Temurin 17 users) (other cause)",
-  "718 2026-12-25 Debian and Ubuntu anacron package users (other cause)"
+  "719 2026-12-25 Coinbase (code flaw)",
+  "720 2026-12-25 The Intercept (other cause)"
  ],
- "added_proofs": [
-  "104 Mojo 1.2 ownership system (micro-Mojo formal semantics)"
- ],
- "archived": 2,
+ "added_proofs": [],
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 102,
