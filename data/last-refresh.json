@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-27T21:19:43+00:00",
- "today": "2026-12-27",
+ "run_at": "2026-12-28T14:00:18+00:00",
+ "today": "2026-12-28",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -39,11 +39,14 @@
  ],
  "errors": [],
  "added_incidents": [
-  "724 2026-12-27 Vodafone (other cause)",
-  "725 2026-12-27 Rogers Communications (other cause)"
+  "726 2026-12-28 Springer Nature (other cause)",
+  "727 2026-12-28 Krakow city hall (other cause)",
+  "728 2026-12-28 Mistral AI (Vibe users) (other cause)",
+  "729 2026-12-28 Blackboard (other cause)",
+  "730 2026-12-28 PaperCut NG/MF server users (code flaw)"
  ],
  "added_proofs": [],
- "archived": 0,
+ "archived": 1,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 102,
