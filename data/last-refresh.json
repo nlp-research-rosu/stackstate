@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-28T14:00:18+00:00",
- "today": "2026-12-28",
+ "run_at": "2026-12-29T00:53:11+00:00",
+ "today": "2026-12-29",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
@@ -8,13 +8,15 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 11,
+  "https://techcrunch.com/category/security/feed/": 9,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 0,
   "https://rss.arxiv.org/rss/cs.PL": 0,
   "https://rss.arxiv.org/rss/cs.CR": 0
  },
  "kev_skipped": [
+  "CVE-2026-139968",
+  "CVE-2026-155261",
   "CVE-2026-125615",
   "CVE-2026-144980",
   "CVE-2022-32793",
@@ -39,17 +41,18 @@
  ],
  "errors": [],
  "added_incidents": [
-  "726 2026-12-28 Springer Nature (other cause)",
-  "727 2026-12-28 Krakow city hall (other cause)",
-  "728 2026-12-28 Mistral AI (Vibe users) (other cause)",
-  "729 2026-12-28 Blackboard (other cause)",
-  "730 2026-12-28 PaperCut NG/MF server users (code flaw)"
+  "731 2026-12-28 Japan Digital Agency (My Number Portal) (other cause)",
+  "732 2026-12-28 HaloPSA users (self-hosted and hosted) (code flaw)",
+  "733 2026-12-28 University of Arizona (other cause)",
+  "734 2026-12-28 40th Chaos Communication Congress (40C3) attendees (other cause)",
+  "735 2026-12-28 LiteLLM AI infrastructure deployments (code flaw)",
+  "736 2026-12-28 AdalFlow PyPI package users (other cause)"
  ],
  "added_proofs": [],
- "archived": 1,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 102,
+ "news_items": 100,
  "llm": true,
- "in_focus": "672"
+ "in_focus": "731"
 }
