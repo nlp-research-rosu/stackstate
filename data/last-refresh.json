@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T00:53:11+00:00",
+ "run_at": "2026-12-29T13:24:32+00:00",
  "today": "2026-12-29",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -10,13 +10,12 @@
   "https://krebsonsecurity.com/feed/": 1,
   "https://techcrunch.com/category/security/feed/": 9,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 0,
-  "https://rss.arxiv.org/rss/cs.PL": 0,
-  "https://rss.arxiv.org/rss/cs.CR": 0
+  "https://rss.arxiv.org/rss/cs.LO": 49,
+  "https://rss.arxiv.org/rss/cs.PL": 18,
+  "https://rss.arxiv.org/rss/cs.CR": 167
  },
  "kev_skipped": [
   "CVE-2026-139968",
-  "CVE-2026-155261",
   "CVE-2026-125615",
   "CVE-2026-144980",
   "CVE-2022-32793",
@@ -41,18 +40,22 @@
  ],
  "errors": [],
  "added_incidents": [
-  "731 2026-12-28 Japan Digital Agency (My Number Portal) (other cause)",
-  "732 2026-12-28 HaloPSA users (self-hosted and hosted) (code flaw)",
-  "733 2026-12-28 University of Arizona (other cause)",
-  "734 2026-12-28 40th Chaos Communication Congress (40C3) attendees (other cause)",
-  "735 2026-12-28 LiteLLM AI infrastructure deployments (code flaw)",
-  "736 2026-12-28 AdalFlow PyPI package users (other cause)"
+  "737 2026-12-28 Rocket Software Rocket Terminal Emulator users (code flaw)",
+  "738 2026-12-29 Red Hat (Ansible Galaxy) (code flaw)",
+  "739 2026-12-29 SonicWall users (federal agencies ordered to patch) (code flaw)",
+  "740 2026-12-29 Citrix (Endpoint Management cloud service customers) (code flaw)",
+  "741 2026-12-29 Phoenix Contact (other cause)",
+  "742 2026-12-29 ByteDance UI-TARS users (including 3 unpatched npm packages) (code flaw)",
+  "743 2026-12-29 Lantern VPN (other cause)",
+  "744 2026-12-29 mailcow users (SOGo webmail) (code flaw)"
  ],
- "added_proofs": [],
+ "added_proofs": [
+  "105 GNU Gzip 1.15 compressor and decompressor"
+ ],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 100,
  "llm": true,
- "in_focus": "731"
+ "in_focus": "740"
 }
