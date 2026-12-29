@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T13:25:39Z",
+ "generated_at": "2026-12-29T22:38:56Z",
  "incidents": [
   {
    "id": "119",
@@ -19266,6 +19266,70 @@
    "zero_day": false,
    "flaw_group": "",
    "people": 0
+  },
+  {
+   "id": "745",
+   "date": "2026-12-29",
+   "victim": "Google",
+   "sector": "Technology / AI",
+   "country": "United States",
+   "attack_type": "Data breach / intellectual property theft",
+   "initial_vector": "An attacker exploited a vulnerability involving a Google employee credential to breach a standalone cloud testing environment.",
+   "root_cause": "",
+   "band": "Applications & data",
+   "layer": "application",
+   "product": "Google cloud testing environment hosting Gemini models",
+   "cve": "unknown",
+   "threat_actor": "unknown",
+   "impact": "Copies of Gemini 4 Hydrogen and Gemini 4 Carbon AI model code stolen during an intrusion on December 24-25, 2026",
+   "records_or_loss": "Code of two Gemini 4 AI models stolen",
+   "amount_lost_usd": "",
+   "funds_recovered_usd": "",
+   "audited_by": "",
+   "formally_verified": "none found",
+   "claim_status": "reported",
+   "source_url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "lang": "Not disclosed",
+   "func": "Unknown",
+   "component": "",
+   "theme": "other",
+   "code_flaw": false,
+   "bug_class": "",
+   "zero_day": false,
+   "flaw_group": "",
+   "people": 0
+  },
+  {
+   "id": "746",
+   "date": "2026-12-29",
+   "victim": "State of Wyoming",
+   "sector": "Government",
+   "country": "United States",
+   "attack_type": "Cyberattack",
+   "initial_vector": "Not disclosed; a series of separate, similarly styled cyberattacks targeted state websites and infrastructure.",
+   "root_cause": "",
+   "band": "Applications & data",
+   "layer": "application",
+   "product": "State government websites and infrastructure",
+   "cve": "unknown",
+   "threat_actor": "unknown",
+   "impact": "State of emergency declared after multiple cyberattacks, the latest affecting government systems this month",
+   "records_or_loss": "not reported",
+   "amount_lost_usd": "",
+   "funds_recovered_usd": "",
+   "audited_by": "",
+   "formally_verified": "none found",
+   "claim_status": "reported",
+   "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "lang": "Not disclosed",
+   "func": "Unknown",
+   "component": "",
+   "theme": "gov",
+   "code_flaw": false,
+   "bug_class": "",
+   "zero_day": false,
+   "flaw_group": "",
+   "people": 0
   }
  ],
  "proofs": [
@@ -21035,6 +21099,23 @@
    "deployed_in": "GNU Gzip, widely shipped in Unix/Linux distributions",
    "source_url": "https://arxiv.org/abs/2612.44904",
    "lang": "C/C++",
+   "func": "Compile & execute"
+  },
+  {
+   "id": "106",
+   "project": "Unute (formally verified WebAssembly compiler)",
+   "band": "Compilers & runtimes",
+   "layer": "runtime",
+   "language": "Rocq",
+   "what_verified": "Correctness of a WebAssembly compiler, described as the first formally verified Wasm compiler, aimed at replacing unverified Wasm-to-native toolchains such as Wasmtime used for isolation. The theorem statement is not given in the truncated abstract.",
+   "by_whom": "Authors of arXiv:2612.42643 (not named in abstract)",
+   "method_class": "proof_assistant",
+   "year": "2026",
+   "status": "VERIFIED",
+   "coverage_of_deployed_code": "The compiler is implemented in Rocq and verified there. Its extent and trusted base are not given in the truncated abstract.",
+   "deployed_in": "Not stated. Wasm compilation for isolation is used in Firefox and Akamai's serverless platform, but the abstract does not say Unute is deployed there.",
+   "source_url": "https://arxiv.org/abs/2612.42643",
+   "lang": "Specs & policy",
    "func": "Compile & execute"
   }
  ],
@@ -24614,5 +24695,5 @@
    }
   ]
  },
- "in_focus": "740"
+ "in_focus": "745"
 }

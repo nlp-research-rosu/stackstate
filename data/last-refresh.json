@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T13:24:32+00:00",
+ "run_at": "2026-12-29T22:38:18+00:00",
  "today": "2026-12-29",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -15,6 +15,10 @@
   "https://rss.arxiv.org/rss/cs.CR": 167
  },
  "kev_skipped": [
+  "CVE-2026-161211",
+  "CVE-2026-52728",
+  "CVE-2020-15175",
+  "CVE-2026-149358",
   "CVE-2026-139968",
   "CVE-2026-125615",
   "CVE-2026-144980",
@@ -40,22 +44,16 @@
  ],
  "errors": [],
  "added_incidents": [
-  "737 2026-12-28 Rocket Software Rocket Terminal Emulator users (code flaw)",
-  "738 2026-12-29 Red Hat (Ansible Galaxy) (code flaw)",
-  "739 2026-12-29 SonicWall users (federal agencies ordered to patch) (code flaw)",
-  "740 2026-12-29 Citrix (Endpoint Management cloud service customers) (code flaw)",
-  "741 2026-12-29 Phoenix Contact (other cause)",
-  "742 2026-12-29 ByteDance UI-TARS users (including 3 unpatched npm packages) (code flaw)",
-  "743 2026-12-29 Lantern VPN (other cause)",
-  "744 2026-12-29 mailcow users (SOGo webmail) (code flaw)"
+  "745 2026-12-29 Google (other cause)",
+  "746 2026-12-29 State of Wyoming (other cause)"
  ],
  "added_proofs": [
-  "105 GNU Gzip 1.15 compressor and decompressor"
+  "106 Unute (formally verified WebAssembly compiler)"
  ],
  "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 100,
  "llm": true,
- "in_focus": "740"
+ "in_focus": "745"
 }
