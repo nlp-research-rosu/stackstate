@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-30T12:39:46+00:00",
+ "run_at": "2026-12-30T22:42:56+00:00",
  "today": "2026-12-30",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,13 +8,14 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 8,
+  "https://techcrunch.com/category/security/feed/": 9,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 17,
   "https://rss.arxiv.org/rss/cs.PL": 5,
   "https://rss.arxiv.org/rss/cs.CR": 67
  },
  "kev_skipped": [
+  "CVE-2026-149566",
   "CVE-2026-52728",
   "CVE-2026-149358",
   "CVE-2026-139968",
@@ -41,19 +42,24 @@
  ],
  "errors": [],
  "added_incidents": [
-  "747 2026-12-29 Validator Nu.Validator users (code flaw)",
-  "748 2026-12-29 GLPI Project / Teclib GLPI users (code flaw)",
-  "749 2026-12-30 Coinbase (other cause)",
-  "750 2026-12-30 Oscar Health (other cause)",
-  "751 2026-12-30 ezTaxReturn (other cause)",
-  "752 2026-12-30 iPhone users infected by the P7 stealer (other cause)",
-  "753 2026-12-30 Apache Software Foundation (other cause)"
+  "754 2026-12-30 Trellix HX Console users (code flaw)",
+  "755 2026-12-30 Trellix HX Console users (code flaw)",
+  "756 2026-12-30 Trellix HX Console users (code flaw)",
+  "757 2026-12-30 PaperCut NG/MF users (code flaw)",
+  "758 2026-12-30 PaperCut NG/MF users (code flaw)",
+  "759 2026-12-30 PaperCut NG/MF users (code flaw)",
+  "760 2026-12-30 PaperCut MF users (code flaw)",
+  "761 2026-12-30 Princess Cruises customers (other cause)",
+  "762 2026-12-30 Rhode Island Judiciary (other cause)",
+  "763 2026-12-30 Slovakia Government Office (other cause)",
+  "764 2026-12-30 Carel boss users (code flaw)",
+  "765 2026-12-30 Citrix NetScaler users (code flaw)"
  ],
  "added_proofs": [],
- "archived": 3,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 100,
+ "news_items": 101,
  "llm": true,
  "in_focus": "745"
 }
