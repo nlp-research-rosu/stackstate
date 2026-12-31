@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T12:56:13+00:00",
+ "run_at": "2026-12-31T22:33:31+00:00",
  "today": "2026-12-31",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -15,6 +15,7 @@
   "https://rss.arxiv.org/rss/cs.CR": 74
  },
  "kev_skipped": [
+  "CVE-2026-160777",
   "CVE-2026-52728",
   "CVE-2026-149358",
   "CVE-2026-139968",
@@ -23,12 +24,15 @@
  ],
  "errors": [],
  "added_incidents": [
-  "766 2026-12-30 Broadcom VMware vCenter users (code flaw)",
-  "767 2026-12-31 Zoho (other cause)",
-  "768 2026-12-31 ZeroTier (code flaw)"
+  "769 2026-12-31 Commonwealth of Virginia state agencies (other cause)",
+  "770 2026-12-31 Anthropic (other cause)",
+  "771 2026-12-31 Vail Resorts (other cause)",
+  "772 2026-12-31 Brunello Cucinelli (other cause)",
+  "773 2026-12-31 French government (state websites including tax website and driver's license services) (other cause)",
+  "774 2026-12-31 Royal Spanish Football Federation (RFEF) (other cause)"
  ],
  "added_proofs": [],
- "archived": 7,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 101,
