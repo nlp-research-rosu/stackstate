@@ -1,21 +1,20 @@
 {
- "run_at": "2026-12-31T22:33:31+00:00",
- "today": "2026-12-31",
+ "run_at": "2027-01-01T13:29:08+00:00",
+ "today": "2027-01-01",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
   "https://therecord.media/feed": 5,
   "https://www.securityweek.com/feed/": 10,
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
-  "https://krebsonsecurity.com/feed/": 2,
-  "https://techcrunch.com/category/security/feed/": 9,
+  "https://krebsonsecurity.com/feed/": 1,
+  "https://techcrunch.com/category/security/feed/": 8,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
-  "https://rss.arxiv.org/rss/cs.LO": 15,
-  "https://rss.arxiv.org/rss/cs.PL": 8,
-  "https://rss.arxiv.org/rss/cs.CR": 74
+  "https://rss.arxiv.org/rss/cs.LO": 11,
+  "https://rss.arxiv.org/rss/cs.PL": 4,
+  "https://rss.arxiv.org/rss/cs.CR": 68
  },
  "kev_skipped": [
-  "CVE-2026-160777",
   "CVE-2026-52728",
   "CVE-2026-149358",
   "CVE-2026-139968",
@@ -24,18 +23,16 @@
  ],
  "errors": [],
  "added_incidents": [
-  "769 2026-12-31 Commonwealth of Virginia state agencies (other cause)",
-  "770 2026-12-31 Anthropic (other cause)",
-  "771 2026-12-31 Vail Resorts (other cause)",
-  "772 2026-12-31 Brunello Cucinelli (other cause)",
-  "773 2026-12-31 French government (state websites including tax website and driver's license services) (other cause)",
-  "774 2026-12-31 Royal Spanish Football Federation (RFEF) (other cause)"
+  "775 2026-12-31 Halo Service Solutions HaloPSA users (code flaw)",
+  "776 2027-01-01 ProjectDiscovery (nuclei-templates) (other cause)",
+  "777 2027-01-01 Foxit (code flaw)",
+  "778 2027-01-01 Zapier (other cause)"
  ],
  "added_proofs": [],
- "archived": 0,
+ "archived": 5,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 101,
+ "news_items": 99,
  "llm": true,
  "in_focus": "745"
 }
