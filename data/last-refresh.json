@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T13:29:08+00:00",
+ "run_at": "2027-01-01T22:37:55+00:00",
  "today": "2027-01-01",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -23,13 +23,10 @@
  ],
  "errors": [],
  "added_incidents": [
-  "775 2026-12-31 Halo Service Solutions HaloPSA users (code flaw)",
-  "776 2027-01-01 ProjectDiscovery (nuclei-templates) (other cause)",
-  "777 2027-01-01 Foxit (code flaw)",
-  "778 2027-01-01 Zapier (other cause)"
+  "779 2027-01-01 iPhone users on vulnerable iOS 27 versions (d0wnp0ur exploit kit) (code flaw)"
  ],
  "added_proofs": [],
- "archived": 5,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
  "news_items": 99,
