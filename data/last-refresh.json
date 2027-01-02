@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-02T12:00:16+00:00",
+ "run_at": "2027-01-02T21:29:23+00:00",
  "today": "2027-01-02",
  "feeds": {
   "https://www.bleepingcomputer.com/feed/": 15,
@@ -8,7 +8,7 @@
   "https://www.helpnetsecurity.com/feed/": 10,
   "https://feeds.feedburner.com/TheHackersNews": 50,
   "https://krebsonsecurity.com/feed/": 1,
-  "https://techcrunch.com/category/security/feed/": 8,
+  "https://techcrunch.com/category/security/feed/": 9,
   "https://rekt.news/rss.xml": "error: HTTP Error 500: Internal Server Error",
   "https://rss.arxiv.org/rss/cs.LO": 0,
   "https://rss.arxiv.org/rss/cs.PL": 0,
@@ -22,12 +22,17 @@
   "CVE-2026-144980"
  ],
  "errors": [],
- "added_incidents": [],
+ "added_incidents": [
+  "780 2027-01-02 Roblox players on Windows PCs (code flaw)",
+  "781 2027-01-02 Alby (Alby Cloud customers) (other cause)",
+  "782 2027-01-02 WhatsApp Business messaging providers and the businesses they send messages for (other cause)",
+  "783 2027-01-02 AlmaLinux (code flaw)"
+ ],
  "added_proofs": [],
- "archived": 1,
+ "archived": 0,
  "bugpipe": true,
  "bugpipe_bugs": 158,
- "news_items": 99,
+ "news_items": 100,
  "llm": true,
  "in_focus": "745"
 }
